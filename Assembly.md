@@ -1,1 +1,1 @@
-The instructions will be updated soon
+First print the STL files found in STL folder 
