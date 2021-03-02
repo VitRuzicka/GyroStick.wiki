@@ -24,6 +24,9 @@
 </ul>
 </ul>
 <p>&nbsp;</p>
+<h2>Diagram</h2>
+<img src="https://github.com/VitRuzicka/GyroStick/blob/main/img/circ.png">
+<p>&nbsp;</p>
 <h2>Software</h2>
 <p>Not ready yet - stay tuned! There will be a esp8266 rx with PPM and SBUS output, connected to esp32 via esp-now&nbsp;</p>
 <p>&nbsp;</p>
