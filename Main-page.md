@@ -2,7 +2,7 @@
 <h2><strong>BOM:</strong></h2>
 <h2>3d printed parts</h2>
 <p>Please print the newest version located in folder stable or get the STLs&nbsp; from STL folder on github.</p>
-<p>You can edit and tweak the files here: <a href="https://cad.onshape.com/documents/b3c1199856b12aa9a28603eb/w/a9a976ad83ac583be5dcaa99/e/4ac61a4f71fcc0e35afef49c">Here</a></p>
+<p>You can edit and tweak the files here: <a href="https://cad.onshape.com/documents/b3c1199856b12aa9a28603eb/w/a9a976ad83ac583be5dcaa99/e/533496b5d4947bf780cb02f0">Here</a></p>
 <h2>Electronics and hardware</h2>
 <p>- might change further in development</p>
 <ul>
@@ -28,7 +28,7 @@
 <img src="https://github.com/VitRuzicka/GyroStick/blob/main/img/circ.png">
 <p>&nbsp;</p>
 <h2>Software</h2>
-<p>Not ready yet - stay tuned! There will be a esp8266 rx with PPM and SBUS output, connected to esp32 via esp-now&nbsp;</p>
+<p>Not ready yet - stay tuned! I'm playying with IMU and soon releasing beta sw. There will be a esp8266 rx with PPM and SBUS output, connected to esp32 via esp-now&nbsp;</p>
 <p>&nbsp;</p>
 <p>I am planning to connect this gyrostick to taranis as slave device in order to keep current frsky protocol and to not change any radio protocol, because of this, it will be universal and usable even with flysky radios. There will be atleast two ways to connect the esp rx to radio - PPM and SBUS</p>
 <ul>
