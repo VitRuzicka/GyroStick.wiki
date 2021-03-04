@@ -2,7 +2,7 @@
 <h2><strong>BOM:</strong></h2>
 <h2>3d printed parts</h2>
 <p>Please print the newest version located in folder stable or get the STLs&nbsp; from STL folder on github.</p>
-<p>You can edit and tweak the files here: <a href="https://cad.onshape.com/documents/b3c1199856b12aa9a28603eb/w/a9a976ad83ac583be5dcaa99/e/533496b5d4947bf780cb02f0">Here</a></p>
+<p>You can edit and tweak the files here: <a href="https://cad.onshape.com/documents/b3c1199856b12aa9a28603eb/w/a9a976ad83ac583be5dcaa99/e/f11f22942c49f3039046e6ce">Here</a></p>
 <h2>Electronics and hardware</h2>
 <p>- might change further in development</p>
 <ul>
